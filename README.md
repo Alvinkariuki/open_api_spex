@@ -87,7 +87,7 @@ security: [%{"authorization" => []}]
 
 If you require authorization for all endpoints you can declare the `security` in the main spec. In case you need authorization only for specific endpoints, or if you are using more than one security scheme, you can declare it as part of each operation.
 
-To learn more about the different security schemes please the check the [official documentation](https://swagger.io/docs/specification/authentication/).
+To learn more about the different security schemes please check the [official documentation](https://swagger.io/docs/specification/authentication/).
 
 ### Operations
 
